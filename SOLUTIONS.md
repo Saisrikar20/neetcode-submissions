@@ -1,10 +1,10 @@
 # 📑 Master DSA Solutions & Iterations Catalog
 
-A comprehensive indexing of all **30** solved problems and **38** solution iterations from the Blind 75 / NeetCode curriculum.
+A comprehensive indexing of all **31** solved problems and **39** solution iterations from the Blind 75 / NeetCode curriculum.
 
-- **Curriculum Progress:** 30 / 75 (40.0%)
-- **Difficulty Distribution:** 🟢 Easy: 11 | 🟡 Medium: 17 | 🔴 Hard: 2
-- **Total Solution Iterations:** 38 attempts
+- **Curriculum Progress:** 31 / 75 (41.3%)
+- **Difficulty Distribution:** 🟢 Easy: 11 | 🟡 Medium: 18 | 🔴 Hard: 2
+- **Total Solution Iterations:** 39 attempts
 - **Author Profile:** [@saisrikar07](https://leetcode.com/u/saisrikar07/)
 
 [⬅️ Return to Main README](./README.md)
@@ -36,6 +36,7 @@ A comprehensive indexing of all **30** solved problems and **38** solution itera
 | 424 | **Sliding Window** | **Longest Repeating Character Replacement** | [LC #424](https://leetcode.com/problems/longest-repeating-character-replacement/) | [NeetCode](https://neetcode.io/problems/longest-repeating-substring-with-replacement) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v0`](./Data%20Structures%20%26%20Algorithms/longest-repeating-substring-with-replacement/submission-0.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/longest-repeating-substring-with-replacement/submission-0.py) | `Sliding Window, Max Frequency` |
 | 20 | **Stack** | **Valid Parentheses** | [LC #20](https://leetcode.com/problems/valid-parentheses/) | [NeetCode](https://neetcode.io/problems/validate-parentheses) | <img src="https://img.shields.io/badge/-Easy-22C55E?style=flat-square" alt="Easy"> | [`v6`](./Data%20Structures%20%26%20Algorithms/Stack/validate-parentheses/submission-6.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/Stack/validate-parentheses/submission-6.py) | `Stack, LIFO Matching` |
 | 100 | **Trees** | **Same Tree** | [LC #100](https://leetcode.com/problems/same-tree/) | [NeetCode](https://neetcode.io/problems/same-binary-tree) | <img src="https://img.shields.io/badge/-Easy-22C55E?style=flat-square" alt="Easy"> | [`v3`](./Data%20Structures%20%26%20Algorithms/same-binary-tree/submission-3.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/same-binary-tree/submission-3.py) | `DFS Tree Comparison` |
+| 102 | **Trees** | **Binary Tree Level Order Traversal** | [LC #102](https://leetcode.com/problems/binary-tree-level-order-traversal/) | [NeetCode](https://neetcode.io/problems/level-order-traversal-of-binary-tree) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v0`](./Data%20Structures%20%26%20Algorithms/level-order-traversal-of-binary-tree/submission-0.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/level-order-traversal-of-binary-tree/submission-0.py) | `BFS, Queue Level Batching` |
 | 226 | **Trees** | **Invert Binary Tree** | [LC #226](https://leetcode.com/problems/invert-binary-tree/) | [NeetCode](https://neetcode.io/problems/invert-a-binary-tree) | <img src="https://img.shields.io/badge/-Easy-22C55E?style=flat-square" alt="Easy"> | [`v0`](./Data%20Structures%20%26%20Algorithms/invert-a-binary-tree/submission-0.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/invert-a-binary-tree/submission-0.py) | `DFS Recursion / BFS` |
 | 235 | **Trees** | **Lowest Common Ancestor of a BST** | [LC #235](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | [NeetCode](https://neetcode.io/problems/lowest-common-ancestor-in-binary-search-tree) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v0`](./Data%20Structures%20%26%20Algorithms/lowest-common-ancestor-in-binary-search-tree/submission-0.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/lowest-common-ancestor-in-binary-search-tree/submission-0.py) | `BST Properties, Value Splitting` |
 | 572 | **Trees** | **Subtree of Another Tree** | [LC #572](https://leetcode.com/problems/subtree-of-another-tree/) | [NeetCode](https://neetcode.io/problems/subtree-of-a-binary-tree) | <img src="https://img.shields.io/badge/-Easy-22C55E?style=flat-square" alt="Easy"> | [`v4`](./Data%20Structures%20%26%20Algorithms/subtree-of-a-binary-tree/submission-4.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/subtree-of-a-binary-tree/submission-4.py) | `DFS Tree Matching` |
