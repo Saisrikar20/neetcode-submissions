@@ -1,10 +1,10 @@
 # 📑 Master DSA Solutions & Iterations Catalog
 
-A comprehensive indexing of all **32** solved problems and **40** solution iterations from the Blind 75 / NeetCode curriculum.
+A comprehensive indexing of all **33** solved problems and **41** solution iterations from the Blind 75 / NeetCode curriculum.
 
-- **Curriculum Progress:** 32 / 75 (42.7%)
-- **Difficulty Distribution:** 🟢 Easy: 11 | 🟡 Medium: 19 | 🔴 Hard: 2
-- **Total Solution Iterations:** 40 attempts
+- **Curriculum Progress:** 33 / 75 (44.0%)
+- **Difficulty Distribution:** 🟢 Easy: 11 | 🟡 Medium: 20 | 🔴 Hard: 2
+- **Total Solution Iterations:** 41 attempts
 - **Author Profile:** [@saisrikar07](https://leetcode.com/u/saisrikar07/)
 
 [⬅️ Return to Main README](./README.md)
@@ -39,6 +39,7 @@ A comprehensive indexing of all **32** solved problems and **40** solution itera
 | 100 | **Trees** | **Same Tree** | [LC #100](https://leetcode.com/problems/same-tree/) | [NeetCode](https://neetcode.io/problems/same-binary-tree) | <img src="https://img.shields.io/badge/-Easy-22C55E?style=flat-square" alt="Easy"> | [`v3`](./Data%20Structures%20%26%20Algorithms/same-binary-tree/submission-3.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/same-binary-tree/submission-3.py) | `DFS Tree Comparison` |
 | 102 | **Trees** | **Binary Tree Level Order Traversal** | [LC #102](https://leetcode.com/problems/binary-tree-level-order-traversal/) | [NeetCode](https://neetcode.io/problems/level-order-traversal-of-binary-tree) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v0`](./Data%20Structures%20%26%20Algorithms/level-order-traversal-of-binary-tree/submission-0.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/level-order-traversal-of-binary-tree/submission-0.py) | `BFS, Queue Level Batching` |
 | 226 | **Trees** | **Invert Binary Tree** | [LC #226](https://leetcode.com/problems/invert-binary-tree/) | [NeetCode](https://neetcode.io/problems/invert-a-binary-tree) | <img src="https://img.shields.io/badge/-Easy-22C55E?style=flat-square" alt="Easy"> | [`v0`](./Data%20Structures%20%26%20Algorithms/invert-a-binary-tree/submission-0.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/invert-a-binary-tree/submission-0.py) | `DFS Recursion / BFS` |
+| 230 | **Trees** | **Kth Smallest Element in a BST** | [LC #230](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | [NeetCode](https://neetcode.io/problems/kth-smallest-integer-in-bst) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v0`](./Data%20Structures%20%26%20Algorithms/kth-smallest-integer-in-bst/submission-0.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/kth-smallest-integer-in-bst/submission-0.py) | `BST In-order Traversal` |
 | 235 | **Trees** | **Lowest Common Ancestor of a BST** | [LC #235](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | [NeetCode](https://neetcode.io/problems/lowest-common-ancestor-in-binary-search-tree) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v0`](./Data%20Structures%20%26%20Algorithms/lowest-common-ancestor-in-binary-search-tree/submission-0.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/lowest-common-ancestor-in-binary-search-tree/submission-0.py) | `BST Properties, Value Splitting` |
 | 572 | **Trees** | **Subtree of Another Tree** | [LC #572](https://leetcode.com/problems/subtree-of-another-tree/) | [NeetCode](https://neetcode.io/problems/subtree-of-a-binary-tree) | <img src="https://img.shields.io/badge/-Easy-22C55E?style=flat-square" alt="Easy"> | [`v4`](./Data%20Structures%20%26%20Algorithms/subtree-of-a-binary-tree/submission-4.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/subtree-of-a-binary-tree/submission-4.py) | `DFS Tree Matching` |
 | 11 | **Two Pointers** | **Container With Most Water** | [LC #11](https://leetcode.com/problems/container-with-most-water/) | [NeetCode](https://neetcode.io/problems/max-water-container) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v0`](./Data%20Structures%20%26%20Algorithms/Two%20Pointers/max-water-container/submission-0.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/Two%20Pointers/max-water-container/submission-0.py) | `Two Pointers, Greedy Height Boundary` |
