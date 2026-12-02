@@ -1,10 +1,10 @@
 # 📑 Master DSA Solutions & Iterations Catalog
 
-A comprehensive indexing of all **34** solved problems and **42** solution iterations from the Blind 75 / NeetCode curriculum.
+A comprehensive indexing of all **35** solved problems and **43** solution iterations from the Blind 75 / NeetCode curriculum.
 
-- **Curriculum Progress:** 34 / 75 (45.3%)
-- **Difficulty Distribution:** 🟢 Easy: 11 | 🟡 Medium: 21 | 🔴 Hard: 2
-- **Total Solution Iterations:** 42 attempts
+- **Curriculum Progress:** 35 / 75 (46.7%)
+- **Difficulty Distribution:** 🟢 Easy: 11 | 🟡 Medium: 21 | 🔴 Hard: 3
+- **Total Solution Iterations:** 43 attempts
 - **Author Profile:** [@saisrikar07](https://leetcode.com/u/saisrikar07/)
 
 [⬅️ Return to Main README](./README.md)
@@ -39,6 +39,7 @@ A comprehensive indexing of all **34** solved problems and **42** solution itera
 | 20 | **Stack** | **Valid Parentheses** | [LC #20](https://leetcode.com/problems/valid-parentheses/) | [NeetCode](https://neetcode.io/problems/validate-parentheses) | <img src="https://img.shields.io/badge/-Easy-22C55E?style=flat-square" alt="Easy"> | [`v6`](./Data%20Structures%20%26%20Algorithms/Stack/validate-parentheses/submission-6.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/Stack/validate-parentheses/submission-6.py) | `Stack, LIFO Matching` |
 | 100 | **Trees** | **Same Tree** | [LC #100](https://leetcode.com/problems/same-tree/) | [NeetCode](https://neetcode.io/problems/same-binary-tree) | <img src="https://img.shields.io/badge/-Easy-22C55E?style=flat-square" alt="Easy"> | [`v3`](./Data%20Structures%20%26%20Algorithms/same-binary-tree/submission-3.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/same-binary-tree/submission-3.py) | `DFS Tree Comparison` |
 | 102 | **Trees** | **Binary Tree Level Order Traversal** | [LC #102](https://leetcode.com/problems/binary-tree-level-order-traversal/) | [NeetCode](https://neetcode.io/problems/level-order-traversal-of-binary-tree) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v0`](./Data%20Structures%20%26%20Algorithms/level-order-traversal-of-binary-tree/submission-0.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/level-order-traversal-of-binary-tree/submission-0.py) | `BFS, Queue Level Batching` |
+| 124 | **Trees** | **Binary Tree Maximum Path Sum** | [LC #124](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | [NeetCode](https://neetcode.io/problems/binary-tree-maximum-path-sum) | <img src="https://img.shields.io/badge/-Hard-EF4444?style=flat-square" alt="Hard"> | [`v2`](./Data%20Structures%20%26%20Algorithms/binary-tree-maximum-path-sum/submission-2.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/binary-tree-maximum-path-sum/submission-2.py) | `DFS Post-order, Global Max` |
 | 226 | **Trees** | **Invert Binary Tree** | [LC #226](https://leetcode.com/problems/invert-binary-tree/) | [NeetCode](https://neetcode.io/problems/invert-a-binary-tree) | <img src="https://img.shields.io/badge/-Easy-22C55E?style=flat-square" alt="Easy"> | [`v0`](./Data%20Structures%20%26%20Algorithms/invert-a-binary-tree/submission-0.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/invert-a-binary-tree/submission-0.py) | `DFS Recursion / BFS` |
 | 230 | **Trees** | **Kth Smallest Element in a BST** | [LC #230](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | [NeetCode](https://neetcode.io/problems/kth-smallest-integer-in-bst) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v0`](./Data%20Structures%20%26%20Algorithms/kth-smallest-integer-in-bst/submission-0.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/kth-smallest-integer-in-bst/submission-0.py) | `BST In-order Traversal` |
 | 235 | **Trees** | **Lowest Common Ancestor of a BST** | [LC #235](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | [NeetCode](https://neetcode.io/problems/lowest-common-ancestor-in-binary-search-tree) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v0`](./Data%20Structures%20%26%20Algorithms/lowest-common-ancestor-in-binary-search-tree/submission-0.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/lowest-common-ancestor-in-binary-search-tree/submission-0.py) | `BST Properties, Value Splitting` |

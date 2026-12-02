@@ -7,7 +7,7 @@
 </p>
 
 <!-- BADGES:START -->
-[![LeetCode Profile](https://img.shields.io/badge/LeetCode-@saisrikar07-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/saisrikar07/) [![Blind 75 Progress](https://img.shields.io/badge/Blind_75-34%2F75_(45.3%25)-2563EB?style=for-the-badge&logo=target&logoColor=white)](#-live-metrics-dashboard) [![Easy Solved](https://img.shields.io/badge/Easy-11-22C55E?style=for-the-badge)](#-complete-solutions-directory) [![Medium Solved](https://img.shields.io/badge/Medium-21-F59E0B?style=for-the-badge)](#-complete-solutions-directory) [![Hard Solved](https://img.shields.io/badge/Hard-2-EF4444?style=for-the-badge)](#-complete-solutions-directory) [![Total Attempts](https://img.shields.io/badge/Iterations-42_attempts-8B5CF6?style=for-the-badge&logo=git&logoColor=white)](#-iterative-refinement-framework) [![Language](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org) [![CI/CD Automated](https://img.shields.io/badge/CI%2FCD-Auto--Catalog-06B6D4?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/Saisrikar20/neetcode-submissions/actions) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sai_Srikar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sai-srikar-b-54b1b8359) [![Views](https://komarev.com/ghpvc/?username=Saisrikar20-neetcode-submissions&label=REPO+VIEWS&color=0e75b6&style=for-the-badge)](https://github.com/Saisrikar20/neetcode-submissions)
+[![LeetCode Profile](https://img.shields.io/badge/LeetCode-@saisrikar07-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/saisrikar07/) [![Blind 75 Progress](https://img.shields.io/badge/Blind_75-35%2F75_(46.7%25)-2563EB?style=for-the-badge&logo=target&logoColor=white)](#-live-metrics-dashboard) [![Easy Solved](https://img.shields.io/badge/Easy-11-22C55E?style=for-the-badge)](#-complete-solutions-directory) [![Medium Solved](https://img.shields.io/badge/Medium-21-F59E0B?style=for-the-badge)](#-complete-solutions-directory) [![Hard Solved](https://img.shields.io/badge/Hard-3-EF4444?style=for-the-badge)](#-complete-solutions-directory) [![Total Attempts](https://img.shields.io/badge/Iterations-43_attempts-8B5CF6?style=for-the-badge&logo=git&logoColor=white)](#-iterative-refinement-framework) [![Language](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org) [![CI/CD Automated](https://img.shields.io/badge/CI%2FCD-Auto--Catalog-06B6D4?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/Saisrikar20/neetcode-submissions/actions) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sai_Srikar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sai-srikar-b-54b1b8359) [![Views](https://komarev.com/ghpvc/?username=Saisrikar20-neetcode-submissions&label=REPO+VIEWS&color=0e75b6&style=for-the-badge)](https://github.com/Saisrikar20/neetcode-submissions)
 <!-- BADGES:END -->
 
 <br/>
@@ -34,11 +34,11 @@ The metrics below are automatically synchronized with the codebase via GitHub Ac
 <!-- METRICS:START -->
 | Metric | Count | Visual Distribution / Goal | Status |
 |:---|:---:|:---|:---:|
-| 🎯 **Blind 75 Benchmark** | **34 / 75** | `███████░░░░░░░░` **45.3%** | ⚡ **In Flight** |
-| 🟢 **Easy Problems** | **11** | `████░░░░░░░░` **32.4%** of solved | 🟢 Stable |
-| 🟡 **Medium Problems** | **21** | `███████░░░░░` **61.8%** of solved | 🟡 Core Focus |
-| 🔴 **Hard Problems** | **2** | `█░░░░░░░░░░░` **5.9%** of solved | 🔴 Frontier |
-| 🔁 **Submissions Tracked** | **42** | Avg **1.2** iterations / problem | 🚀 Iterative |
+| 🎯 **Blind 75 Benchmark** | **35 / 75** | `███████░░░░░░░░` **46.7%** | ⚡ **In Flight** |
+| 🟢 **Easy Problems** | **11** | `████░░░░░░░░` **31.4%** of solved | 🟢 Stable |
+| 🟡 **Medium Problems** | **21** | `███████░░░░░` **60.0%** of solved | 🟡 Core Focus |
+| 🔴 **Hard Problems** | **3** | `█░░░░░░░░░░░` **8.6%** of solved | 🔴 Frontier |
+| 🔁 **Submissions Tracked** | **43** | Avg **1.2** iterations / problem | 🚀 Iterative |
 <!-- METRICS:END -->
 
 > 💡 *Note: The Blind 75 target represents the canonical 75 core patterns required to master technical problem solving.*
@@ -98,7 +98,7 @@ High-level progress across all 18 Data Structures & Algorithms domains:
 | 04 | **[Stack](#stack)** | 🟡 In Progress | **1** / 7 | `█░░░░░░░` 14% | Stack |
 | 05 | **[Binary Search](#binary-search)** | 🟡 In Progress | **2** / 7 | `██░░░░░░` 29% | Binary Search |
 | 06 | **[Linked List](#linked-list)** | 🟢 Done | **6** / 6 | `████████` 100% | Divide and Conquer / Min-Heap, Fast & Slow Pointers, Floyd's Tortoise and Hare, Two Pointers |
-| 07 | **[Trees](#trees)** | 🟡 In Progress | **6** / 14 | `███░░░░░` 43% | BFS, BST In-order Traversal, BST Properties, DFS Recursion / BFS, DFS Tree Comparison, DFS Tree Matching |
+| 07 | **[Trees](#trees)** | 🟡 In Progress | **7** / 14 | `████░░░░` 50% | BFS, BST In-order Traversal, BST Properties, DFS Post-order, DFS Recursion / BFS, DFS Tree Comparison, DFS Tree Matching |
 | 08 | **Tries** | ⚪ Queued | **0** / 3 | `░░░░░░░░` 0% | — |
 | 09 | **Heap / Priority Queue** | ⚪ Queued | **0** / 3 | `░░░░░░░░` 0% | — |
 | 10 | **Backtracking** | ⚪ Queued | **0** / 2 | `░░░░░░░░` 0% | — |
@@ -195,12 +195,13 @@ Click any drawer below to inspect individual problems, direct links to code file
 </details>
 
 <details open>
-<summary><b id="trees">📁 Trees (6/14 solved — 42%)</b> — <i>Click to expand/collapse</i></summary>
+<summary><b id="trees">📁 Trees (7/14 solved — 50%)</b> — <i>Click to expand/collapse</i></summary>
 
 | # | Problem Title | LeetCode | Difficulty | Iterations | Latest Code | Algorithmic Pattern |
 |:---:|:---|:---:|:---:|:---:|:---:|:---|
 | 100 | **[Same Tree](https://neetcode.io/problems/same-binary-tree)** | [#100 LC](https://leetcode.com/problems/same-tree/) | 🟢 **Easy** | [v3](./Data%20Structures%20%26%20Algorithms/same-binary-tree/submission-3.py) | [💻 **v3**](./Data%20Structures%20%26%20Algorithms/same-binary-tree/submission-3.py) | `DFS Tree Comparison` |
 | 102 | **[Binary Tree Level Order Traversal](https://neetcode.io/problems/level-order-traversal-of-binary-tree)** | [#102 LC](https://leetcode.com/problems/binary-tree-level-order-traversal/) | 🟡 **Medium** | [v0](./Data%20Structures%20%26%20Algorithms/level-order-traversal-of-binary-tree/submission-0.py) | [💻 **v0**](./Data%20Structures%20%26%20Algorithms/level-order-traversal-of-binary-tree/submission-0.py) | `BFS, Queue Level Batching` |
+| 124 | **[Binary Tree Maximum Path Sum](https://neetcode.io/problems/binary-tree-maximum-path-sum)** | [#124 LC](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | 🔴 **Hard** | [v2](./Data%20Structures%20%26%20Algorithms/binary-tree-maximum-path-sum/submission-2.py) | [💻 **v2**](./Data%20Structures%20%26%20Algorithms/binary-tree-maximum-path-sum/submission-2.py) | `DFS Post-order, Global Max` |
 | 226 | **[Invert Binary Tree](https://neetcode.io/problems/invert-a-binary-tree)** | [#226 LC](https://leetcode.com/problems/invert-binary-tree/) | 🟢 **Easy** | [v0](./Data%20Structures%20%26%20Algorithms/invert-a-binary-tree/submission-0.py) | [💻 **v0**](./Data%20Structures%20%26%20Algorithms/invert-a-binary-tree/submission-0.py) | `DFS Recursion / BFS` |
 | 230 | **[Kth Smallest Element in a BST](https://neetcode.io/problems/kth-smallest-integer-in-bst)** | [#230 LC](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | 🟡 **Medium** | [v0](./Data%20Structures%20%26%20Algorithms/kth-smallest-integer-in-bst/submission-0.py) | [💻 **v0**](./Data%20Structures%20%26%20Algorithms/kth-smallest-integer-in-bst/submission-0.py) | `BST In-order Traversal` |
 | 235 | **[Lowest Common Ancestor of a BST](https://neetcode.io/problems/lowest-common-ancestor-in-binary-search-tree)** | [#235 LC](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | 🟡 **Medium** | [v0](./Data%20Structures%20%26%20Algorithms/lowest-common-ancestor-in-binary-search-tree/submission-0.py) | [💻 **v0**](./Data%20Structures%20%26%20Algorithms/lowest-common-ancestor-in-binary-search-tree/submission-0.py) | `BST Properties, Value Splitting` |
