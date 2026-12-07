@@ -1,10 +1,10 @@
 # 📑 Master DSA Solutions & Iterations Catalog
 
-A comprehensive indexing of all **39** solved problems and **47** solution iterations from the Blind 75 / NeetCode curriculum.
+A comprehensive indexing of all **40** solved problems and **48** solution iterations from the Blind 75 / NeetCode curriculum.
 
-- **Curriculum Progress:** 39 / 75 (52.0%)
-- **Difficulty Distribution:** 🟢 Easy: 11 | 🟡 Medium: 24 | 🔴 Hard: 4
-- **Total Solution Iterations:** 47 attempts
+- **Curriculum Progress:** 40 / 75 (53.3%)
+- **Difficulty Distribution:** 🟢 Easy: 11 | 🟡 Medium: 25 | 🔴 Hard: 4
+- **Total Solution Iterations:** 48 attempts
 - **Author Profile:** [@saisrikar07](https://leetcode.com/u/saisrikar07/)
 
 [⬅️ Return to Main README](./README.md)
@@ -27,6 +27,7 @@ A comprehensive indexing of all **39** solved problems and **47** solution itera
 | 9999 | **General** | **Depth Of Binary Tree** | [LC #9999](https://leetcode.com/problems/depth-of-binary-tree/) | [NeetCode](https://neetcode.io/problems/depth-of-binary-tree) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v0`](./Data%20Structures%20%26%20Algorithms/depth-of-binary-tree/submission-0.py) · [`v1`](./Data%20Structures%20%26%20Algorithms/depth-of-binary-tree/submission-1.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/depth-of-binary-tree/submission-1.py) | `General Algorithm` |
 | 9999 | **General** | **Design Word Search Data Structure** | [LC #9999](https://leetcode.com/problems/design-word-search-data-structure/) | [NeetCode](https://neetcode.io/problems/design-word-search-data-structure) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v2`](./Data%20Structures%20%26%20Algorithms/design-word-search-data-structure/submission-2.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/design-word-search-data-structure/submission-2.py) | `General Algorithm` |
 | 9999 | **General** | **Find Median In A Data Stream** | [LC #9999](https://leetcode.com/problems/find-median-in-a-data-stream/) | [NeetCode](https://neetcode.io/problems/find-median-in-a-data-stream) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v0`](./Data%20Structures%20%26%20Algorithms/find-median-in-a-data-stream/submission-0.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/find-median-in-a-data-stream/submission-0.py) | `General Algorithm` |
+| 9999 | **General** | **Search For Word Ii** | [LC #9999](https://leetcode.com/problems/search-for-word-ii/) | [NeetCode](https://neetcode.io/problems/search-for-word-ii) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v1`](./Data%20Structures%20%26%20Algorithms/search-for-word-ii/submission-1.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/search-for-word-ii/submission-1.py) | `General Algorithm` |
 | 9999 | **General** | **Valid Binary Search Tree** | [LC #9999](https://leetcode.com/problems/valid-binary-search-tree/) | [NeetCode](https://neetcode.io/problems/valid-binary-search-tree) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v1`](./Data%20Structures%20%26%20Algorithms/valid-binary-search-tree/submission-1.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/valid-binary-search-tree/submission-1.py) | `General Algorithm` |
 | 19 | **Linked List** | **Remove Nth Node From End of List** | [LC #19](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | [NeetCode](https://neetcode.io/problems/remove-node-from-end-of-linked-list) | <img src="https://img.shields.io/badge/-Medium-F59E0B?style=flat-square" alt="Medium"> | [`v1`](./Data%20Structures%20%26%20Algorithms/remove-node-from-end-of-linked-list/submission-1.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/remove-node-from-end-of-linked-list/submission-1.py) | `Fast & Slow Pointers, Dummy Node` |
 | 21 | **Linked List** | **Merge Two Sorted Lists** | [LC #21](https://leetcode.com/problems/merge-two-sorted-lists/) | [NeetCode](https://neetcode.io/problems/merge-two-sorted-linked-lists) | <img src="https://img.shields.io/badge/-Easy-22C55E?style=flat-square" alt="Easy"> | [`v1`](./Data%20Structures%20%26%20Algorithms/merge-two-sorted-linked-lists/submission-1.py) | [💻 Code](./Data%20Structures%20%26%20Algorithms/merge-two-sorted-linked-lists/submission-1.py) | `Two Pointers, Dummy Head` |
